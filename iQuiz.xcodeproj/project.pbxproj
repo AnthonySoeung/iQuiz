@@ -6,8 +6,17 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3AAEBEA82F4676460036F6FB /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAEBE9F2F4676460036F6FB /* ViewController.swift */; };
+		3AAEBEB02F46AC450036F6FB /* QuizRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAEBEAF2F46A9330036F6FB /* QuizRepository.swift */; };
+		3AAEBEB12F46AD1B0036F6FB /* QuizTopic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAEBEAE2F46A9130036F6FB /* QuizTopic.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3A222C4A2F4419EE006C7D09 /* iQuiz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iQuiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3AAEBE9F2F4676460036F6FB /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		3AAEBEAE2F46A9130036F6FB /* QuizTopic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizTopic.swift; sourceTree = "<group>"; };
+		3AAEBEAF2F46A9330036F6FB /* QuizRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizRepository.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +54,9 @@
 		3A222C412F4419EE006C7D09 = {
 			isa = PBXGroup;
 			children = (
+				3AAEBEAD2F46A7BE0036F6FB /* Repository */,
+				3AAEBEAC2F46A7B60036F6FB /* Controller */,
+				3AAEBEA92F46A6F30036F6FB /* Model */,
 				3A222C4C2F4419EE006C7D09 /* iQuiz */,
 				3A222C4B2F4419EE006C7D09 /* Products */,
 			);
@@ -56,6 +68,30 @@
 				3A222C4A2F4419EE006C7D09 /* iQuiz.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		3AAEBEA92F46A6F30036F6FB /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				3AAEBEAE2F46A9130036F6FB /* QuizTopic.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		3AAEBEAC2F46A7B60036F6FB /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				3AAEBE9F2F4676460036F6FB /* ViewController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		3AAEBEAD2F46A7BE0036F6FB /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				3AAEBEAF2F46A9330036F6FB /* QuizRepository.swift */,
+			);
+			path = Repository;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -132,6 +168,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3AAEBEB02F46AC450036F6FB /* QuizRepository.swift in Sources */,
+				3AAEBEB12F46AD1B0036F6FB /* QuizTopic.swift in Sources */,
+				3AAEBEA82F4676460036F6FB /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
