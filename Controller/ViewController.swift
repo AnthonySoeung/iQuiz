@@ -39,5 +39,14 @@ class ViewController: UIViewController, UITableViewDataSource, UITableViewDelega
         alert.addAction(UIAlertAction(title: "OK", style: .default));
         self.present(alert, animated: true);
     }
+    
+    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+        if segue.identifier == "showQuestion" {
+            if let destination = segue.destination as? QuestionViewController,
+               let indexPath = tableView.indexPathForSelectedRow {
+                destination.quiz = QuizRepository.data[indexPath.row];
+            }
+        }
+    }
 }
 
