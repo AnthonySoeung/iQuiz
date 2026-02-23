@@ -7,18 +7,21 @@
 
 
 import UIKit
+import Foundation
 
-
-struct Question {
+struct Question: Codable {
     let text: String;
     let answers: [String];
-    let correctAnswerIndex: Int;
+    let answer: String;
+    
+    var correctAnswerIndex: Int {
+        return (Int(answer) ?? 1) - 1;
+    }
 }
 
-struct QuizTopic {
+struct QuizTopic: Codable {
     let title: String;
-    let description: String;
-    let iconName: String;
+    let desc: String;
     let questions: [Question];
 }
 

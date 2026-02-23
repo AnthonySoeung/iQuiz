@@ -10,6 +10,7 @@
 		3A026C3E2F4B8E64003C9D90 /* QuestionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A026C3D2F4B8E64003C9D90 /* QuestionViewController.swift */; };
 		3A026C402F4B93E8003C9D90 /* AnswerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A026C3F2F4B93E8003C9D90 /* AnswerViewController.swift */; };
 		3A026C422F4B9765003C9D90 /* FinishedViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A026C412F4B9765003C9D90 /* FinishedViewController.swift */; };
+		3AA0F6242F4CDAC7003EECA1 /* QuizManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AA0F6232F4CDAC7003EECA1 /* QuizManager.swift */; };
 		3AAEBEA82F4676460036F6FB /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAEBE9F2F4676460036F6FB /* ViewController.swift */; };
 		3AAEBEB02F46AC450036F6FB /* QuizRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAEBEAF2F46A9330036F6FB /* QuizRepository.swift */; };
 		3AAEBEB12F46AD1B0036F6FB /* QuizTopic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAEBEAE2F46A9130036F6FB /* QuizTopic.swift */; };
@@ -20,6 +21,7 @@
 		3A026C3F2F4B93E8003C9D90 /* AnswerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerViewController.swift; sourceTree = "<group>"; };
 		3A026C412F4B9765003C9D90 /* FinishedViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinishedViewController.swift; sourceTree = "<group>"; };
 		3A222C4A2F4419EE006C7D09 /* iQuiz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iQuiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3AA0F6232F4CDAC7003EECA1 /* QuizManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizManager.swift; sourceTree = "<group>"; };
 		3AAEBE9F2F4676460036F6FB /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		3AAEBEAE2F46A9130036F6FB /* QuizTopic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizTopic.swift; sourceTree = "<group>"; };
 		3AAEBEAF2F46A9330036F6FB /* QuizRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizRepository.swift; sourceTree = "<group>"; };
@@ -88,6 +90,7 @@
 			isa = PBXGroup;
 			children = (
 				3AAEBE9F2F4676460036F6FB /* ViewController.swift */,
+				3AA0F6232F4CDAC7003EECA1 /* QuizManager.swift */,
 				3A026C3D2F4B8E64003C9D90 /* QuestionViewController.swift */,
 				3A026C3F2F4B93E8003C9D90 /* AnswerViewController.swift */,
 				3A026C412F4B9765003C9D90 /* FinishedViewController.swift */,
@@ -181,6 +184,7 @@
 				3AAEBEB02F46AC450036F6FB /* QuizRepository.swift in Sources */,
 				3A026C402F4B93E8003C9D90 /* AnswerViewController.swift in Sources */,
 				3AAEBEB12F46AD1B0036F6FB /* QuizTopic.swift in Sources */,
+				3AA0F6242F4CDAC7003EECA1 /* QuizManager.swift in Sources */,
 				3A026C3E2F4B8E64003C9D90 /* QuestionViewController.swift in Sources */,
 				3AAEBEA82F4676460036F6FB /* ViewController.swift in Sources */,
 			);
