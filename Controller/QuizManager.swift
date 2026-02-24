@@ -24,17 +24,39 @@ class QuizManager {
         
         URLSession.shared.dataTask(with: url) { data, response, error in
             if let data = data {
+                self.saveToLocalDisk(data);
+                
                 do {
-                    let decoder = JSONDecoder()
-                    self.quizzes = try decoder.decode([QuizTopic].self, from: data)
-                    completion(true)
+                    let decodedQuizzes = try JSONDecoder().decode([QuizTopic].self, from: data);
+                    self.quizzes = decodedQuizzes;
+                    completion(true);
                 } catch {
-                    print("JSON Error: \(error)")
-                    completion(false)
+                    print("JSON Decoding Error: \(error)");
+                    completion(false);
                 }
             } else {
-                completion(false)
+                let success = self.loadFromLocalDisk();
+                completion(success);
             }
-        }.resume()
+        }.resume();
+    }
+    
+    private var localFileURL: URL {
+        let paths = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)
+        return paths[0].appendingPathComponent("quizzes.json")
+    }
+
+    func saveToLocalDisk(_ data: Data) {
+        try? data.write(to: localFileURL)
+    }
+
+    func loadFromLocalDisk() -> Bool {
+        guard let data = try? Data(contentsOf: localFileURL) else { return false }
+        do {
+            self.quizzes = try JSONDecoder().decode([QuizTopic].self, from: data)
+            return true
+        } catch {
+            return false
+        }
     }
 }
